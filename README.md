@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  <h2>Frontend Specialist • JavaScript Engineer • UX/UI Designer</h2>
+  <h2>Frontend Specialist • JavaScript Engineer</h2>
 
   <p>
     <a href="https://www.linkedin.com/in/jesus-alcala-rojas/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
@@ -41,8 +41,8 @@ I work with React, Node.js, and React Native to build web and mobile solutions t
       </a>
     </td>
     <td>
-      <a href="https://github.com/jesusalcaladev/dockh">
-        <img src="https://github-stats-extended.vercel.app/api/pin?username=jesusalcaladev&repo=dockh&show_owner=true&theme=dark" alt="dockh" width="400" />
+      <a href="https://github.com/jesusalcaladev/orbit">
+        <img src="https://github-stats-extended.vercel.app/api/pin?username=jesusalcaladev&repo=orbit&show_owner=true&theme=dark" alt="dockh" width="400" />
       </a>
     </td>
   </tr>
