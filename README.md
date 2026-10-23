@@ -41,8 +41,8 @@ I work with React, Node.js, and React Native to build web and mobile solutions t
       </a>
     </td>
     <td>
-      <a href="https://github.com/jesusalcaladev/orbit">
-        <img src="https://github-stats-extended.vercel.app/api/pin?username=jesusalcaladev&repo=orbit&show_owner=true&theme=dark" alt="dockh" width="400" />
+      <a href="https://github.com/jesusalcaladev/zode">
+        <img src="https://github-stats-extended.vercel.app/api/pin?username=jesusalcaladev&repo=zode&show_owner=true&theme=dark" alt="zode agent" width="400" />
       </a>
     </td>
   </tr>
